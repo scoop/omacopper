@@ -16,9 +16,9 @@
         "@eslint/js": "^10.0.1",
         "eslint": "^10.17.0",
         "husky": "^9.1.7",
-        "lint-staged": "^17.7.0",
+        "lint-staged": "^17.7.1",
         "prettier": "^3.10.3",
-        "typescript": "^7.0.2"
+        "typescript": "^7.1.2"
     },
     "lint-staged": {
         "*.{js,json,md,yml}": "prettier --write",
